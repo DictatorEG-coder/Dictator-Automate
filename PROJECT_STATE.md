@@ -1,53 +1,35 @@
 # PROJECT_STATE — Dictator Automate
 
 **Last updated:** 2026-12-11  
-**Overall status:** Specification and planning baseline prepared; awaiting owner approval before application code.
+**Status:** Initial Android foundation scaffold committed to feature branch; CI validation pending.
 
 ## Repository
 - GitHub: https://github.com/DictatorEG-coder/Dictator-Automate
 - Default branch: `main`
-- Initial repository state: empty before documentation bootstrap.
-- Current implementation: none.
-- Release status: not released.
+- Development branch: `feature/android-foundation`
+- Release: not published.
 
-## Approved product direction (proposed baseline)
-- Native Android, Kotlin, Jetpack Compose, Material 3.
-- Light Premium visual direction.
-- Arabic and English with RTL/LTR.
-- Minimum Android 8.0 / API 26.
-- No Root.
-- Macro Recorder: event and gesture modes, within Android capabilities.
-- Script Studio: safe custom DSL first; optional isolated JavaScript deferred.
-- AI: local-first with optional cloud provider later.
-- Cloud Sync: optional future feature; not needed for core functionality.
+## Product baseline
+Native Android / Kotlin / Compose / Material 3; Light Premium; Arabic and English; minimum API 26; no Root. Macro Recorder uses only permitted Android capabilities. Script Studio starts with a constrained DSL. AI and cloud sync are optional future capabilities.
 
-## Method and non-negotiable rules
+## Method
 SPEC → PLAN → BUILD → TEST → REVIEW → SHIP.
-No code before owner approval of the final SPEC and PLAN.
-No feature removal, paid service, signing-key replacement, or public release without explicit approval.
-No unverified test claims. Keep this file updated at each milestone.
 
-## Current documents
-- `SPEC.md` — product scope, priorities, constraints, acceptance criteria.
-- `PLAN.md` — phased implementation and exit gates.
-- `ARCHITECTURE.md` — proposed module boundaries.
-- `PERMISSIONS.md` — permission and compatibility approach.
-- `SECURITY.md` — security baseline.
+No feature removal, paid service, signing-key replacement, or public release without explicit approval. Never report an unrun test as passed.
 
-## Current milestone
-**Phase 0 — Documentation and architecture foundation**
+## Completed
+- SPEC, PLAN, ARCHITECTURE, PERMISSIONS, SECURITY documentation.
+- Android Gradle multi-module scaffold: app, automation-domain, automation-core.
+- Initial Compose launcher screen.
+- Platform-independent automation models.
+- Initial automation validator and unit tests.
+- GitHub Actions workflow for unit tests and debug APK assembly.
 
-Completed:
-- Repository emptiness checked.
-- Product decisions consolidated into SPEC v1.0.
-- Phased development and verification plan drafted.
-- Initial architecture, permissions, and security baseline documented.
+## Pending
+- CI run and build verification.
+- Device install/runtime smoke test.
+- Persistence, trigger/action registries, execution coordinator.
+- Release signing and distribution.
 
-Not started:
-- Android Gradle project.
-- Application source code.
-- CI build workflow.
-- Device tests.
-
-## Next action
-Owner reviews and approves SPEC.md and PLAN.md. After approval, begin Phase 0 implementation setup and verify the first Android build.
+## Next
+Verify CI and fix issues before adding the next engine slice.

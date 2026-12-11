@@ -1,11 +1,5 @@
-plugins {
-    alias(libs.plugins.kotlin.jvm)
-}
-
-kotlin {
-    jvmToolchain(17)
-}
-
+plugins { alias(libs.plugins.kotlin.jvm) }
+kotlin { jvmToolchain(17) }
 dependencies {
     implementation(project(":automation-domain"))
     testImplementation(libs.junit)
