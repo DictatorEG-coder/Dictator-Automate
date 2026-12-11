@@ -1,7 +1,7 @@
 # PROJECT_STATE — Dictator Automate
 
-**Last updated:** 2026-12-11  
-**Status:** Initial Android foundation scaffold committed to feature branch; CI validation pending.
+**Last updated:** 2026-12-12  
+**Status:** Android foundation scaffold committed to feature branch; CI setup correction committed, validation rerun pending.
 
 ## Repository
 - GitHub: https://github.com/DictatorEG-coder/Dictator-Automate
@@ -24,12 +24,14 @@ No feature removal, paid service, signing-key replacement, or public release wit
 - Platform-independent automation models.
 - Initial automation validator and unit tests.
 - GitHub Actions workflow for unit tests and debug APK assembly.
+- Diagnosed first CI failure: setup-android attempted to install the obsolete SDK package `tools`, which is no longer present in the remote package repository.
+- Updated CI to install only required SDK packages: platform-tools, Android 35 platform, and build-tools 35.0.0.
 
 ## Pending
-- CI run and build verification.
+- Rerun CI and verify unit tests plus debug APK assembly.
 - Device install/runtime smoke test.
 - Persistence, trigger/action registries, execution coordinator.
 - Release signing and distribution.
 
 ## Next
-Verify CI and fix issues before adding the next engine slice.
+Verify corrected CI before expanding the automation engine.
